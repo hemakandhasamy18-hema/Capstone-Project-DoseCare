@@ -1,0 +1,53 @@
+.medicine-card {
+  background: var(--dc-white);
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.medicine-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.medicine-card-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--dc-mint);
+  color: var(--dc-forest);
+  display: grid;
+  place-items: center;
+}
+
+.medicine-status {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.medicine-status.taken {
+  background: var(--dc-success-bg);
+  color: var(--dc-success-text);
+}
+
+.medicine-status.missed {
+  background: var(--dc-coral-bg);
+  color: #A6443F;
+}
+
+.medicine-status.due {
+  background: var(--dc-amber-bg);
+  color: #96621E;
+}
+
+.medicine-status.upcoming {
+  background: var(--dc-mint-soft);
+  color: var(--dc-forest);
+}

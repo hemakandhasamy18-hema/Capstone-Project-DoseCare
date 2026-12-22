@@ -1,0 +1,174 @@
+/* =========================================
+   DOSECARE - REMINDERS & SNOOZE / MISSED DOSE ASSISTANT
+   ========================================= */
+
+.rem-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.rem-stat-card {
+  background: var(--dc-white);
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-xs);
+}
+
+.rem-stat-card span {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--dc-muted);
+}
+
+.rem-stat-card strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  color: var(--dc-forest);
+  margin-top: 4px;
+}
+
+.rem-stat-card.due {
+  border-bottom: 3px solid var(--dc-amber);
+}
+.rem-stat-card.missed {
+  border-bottom: 3px solid var(--dc-coral);
+}
+.rem-stat-card.upcoming {
+  border-bottom: 3px solid var(--dc-sage);
+}
+.rem-stat-card.taken {
+  border-bottom: 3px solid var(--dc-forest);
+}
+
+.rem-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.rem-tab {
+  padding: 8px 15px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--dc-border);
+  background: var(--dc-white);
+  color: var(--dc-muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.rem-tab:hover {
+  border-color: var(--dc-sage-light);
+  color: var(--dc-forest);
+}
+
+.rem-tab.active {
+  background: var(--dc-forest);
+  border-color: var(--dc-forest);
+  color: var(--dc-white);
+}
+
+.rem-assistant-banner {
+  background: linear-gradient(135deg, #FDF5E7 0%, #FBF1DF 100%);
+  border: 1px solid var(--dc-amber-border);
+  border-radius: var(--radius-lg);
+  padding: 18px 22px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.rem-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rem-card {
+  background: var(--dc-white);
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-lg);
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  box-shadow: var(--shadow-xs);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.rem-card:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.rem-card.is-missed {
+  border-left: 4px solid var(--dc-coral);
+  background: #FEF9F8;
+}
+
+.rem-card.is-due {
+  border-left: 4px solid var(--dc-amber);
+  background: #FEFCF6;
+}
+
+.rem-card.is-snoozed {
+  border-left: 4px solid var(--dc-sage);
+}
+
+.rem-card-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  min-width: 0;
+}
+
+.rem-time-box {
+  min-width: 82px;
+  padding: 9px 10px;
+  border-radius: 12px;
+  background: var(--dc-mint-soft);
+  color: var(--dc-forest);
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+
+.rem-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1000px) {
+  .rem-summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 740px) {
+  .rem-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .rem-card-actions {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  .rem-summary-grid {
+    grid-template-columns: 1fr;
+  }
+}

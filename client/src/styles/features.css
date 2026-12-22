@@ -1,0 +1,493 @@
+/* =========================================
+   DOSECARE - SPECIALIZED FEATURE PAGES
+   Calendar, Analytics, Refills, Family, Journey, Safety
+   ========================================= */
+
+.dc-two-col {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.dc-three-col {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* HEALTH CALENDAR */
+.cal-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.cal-nav-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cal-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.cal-weekday {
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--dc-muted);
+  padding: 6px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.cal-day-cell {
+  min-height: 68px;
+  border-radius: 13px;
+  border: 1px solid var(--dc-border);
+  background: var(--dc-cream-elevated);
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  transition: all 0.18s ease;
+}
+
+.cal-day-cell:hover:not(:disabled) {
+  border-color: var(--dc-sage);
+  background: var(--dc-white);
+  transform: translateY(-1px);
+}
+
+.cal-day-cell.is-today {
+  border-color: var(--dc-forest);
+  background: var(--dc-mint-soft);
+}
+
+.cal-day-cell.is-selected {
+  box-shadow: 0 0 0 2px var(--dc-forest);
+  background: var(--dc-white);
+}
+
+.cal-day-cell.is-empty {
+  background: transparent;
+  border-color: transparent;
+  cursor: default;
+}
+
+.cal-day-num {
+  font-family: var(--font-heading);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--dc-forest);
+}
+
+.cal-status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  align-self: flex-end;
+}
+
+.cal-status-dot.complete {
+  background: var(--dc-forest);
+}
+.cal-status-dot.partial {
+  background: var(--dc-amber);
+}
+.cal-status-dot.missed {
+  background: var(--dc-coral);
+}
+.cal-status-dot.upcoming {
+  background: var(--dc-sage-light);
+}
+
+.cal-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--dc-border);
+  font-size: 0.78rem;
+  color: var(--dc-muted);
+}
+
+.cal-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ANALYTICS & REFILLS */
+.ana-chart-box {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ana-time-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.ana-time-pill {
+  background: var(--dc-cream-elevated);
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-md);
+  padding: 14px;
+}
+
+.ana-time-pill strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  color: var(--dc-forest);
+  margin: 4px 0 2px;
+}
+
+.refill-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.refill-card {
+  background: var(--dc-white);
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.refill-card.is-low {
+  border-color: var(--dc-coral-border);
+  background: #FFFBFB;
+}
+
+/* FAMILY CARE */
+.fam-card {
+  background: var(--dc-white);
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-xl);
+  padding: 22px;
+  box-shadow: var(--shadow-xs);
+  cursor: pointer;
+  transition: all 0.22s var(--ease-smooth);
+}
+
+.fam-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.fam-card.selected {
+  border-color: var(--dc-forest);
+  background: linear-gradient(155deg, #FFFFFF 0%, #F1F8F4 100%);
+  box-shadow: var(--shadow-md);
+}
+
+/* HEALTH JOURNEY TIMELINE */
+.journey-hero {
+  background: linear-gradient(130deg, #1E1B4B 0%, #4F46E5 60%, #7C3AED 100%);
+  border-radius: var(--radius-xl);
+  padding: 26px 30px;
+  color: var(--dc-white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.journey-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding-left: 24px;
+}
+
+.journey-timeline::before {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 10px;
+  bottom: 10px;
+  width: 2px;
+  background: var(--dc-mint);
+}
+
+.journey-step {
+  position: relative;
+  background: var(--dc-white);
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-md);
+  padding: 15px 18px;
+}
+
+.journey-step-dot {
+  position: absolute;
+  left: -22px;
+  top: 20px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--dc-warm-gray);
+  border: 3px solid var(--dc-white);
+  box-shadow: 0 0 0 1px var(--dc-border);
+}
+
+.journey-step.unlocked .journey-step-dot {
+  background: var(--dc-forest);
+  box-shadow: 0 0 0 2px var(--dc-mint);
+}
+
+.badge-card {
+  background: var(--dc-white);
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.badge-card.locked {
+  opacity: 0.68;
+  background: var(--dc-cream-elevated);
+}
+
+.badge-medal {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: var(--dc-mint);
+  color: var(--dc-forest);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+/* SAFETY CARDS */
+.safety-card {
+  background: var(--dc-white);
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.safety-card.attention {
+  border-left: 4px solid var(--dc-coral);
+}
+
+.safety-card.caution {
+  border-left: 4px solid var(--dc-amber);
+}
+
+.safety-card.safe {
+  border-left: 4px solid var(--dc-sage);
+}
+
+@media (max-width: 1120px) {
+  .dc-two-col,
+  .dc-three-col,
+  .refill-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .ana-time-grid {
+    grid-template-columns: 1fr;
+  }
+  .cal-day-cell {
+    min-height: 54px;
+    padding: 6px;
+  }
+}
+
+/* FAMILY MEMBER MANAGEMENT & MODAL */
+.fam-section-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.fam-avatar-img {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 1px solid var(--dc-border);
+  flex-shrink: 0;
+}
+
+.fam-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.fam-icon-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--dc-border);
+  background: var(--dc-cream-elevated);
+  color: var(--dc-forest);
+  display: grid;
+  place-items: center;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.fam-icon-btn:hover {
+  background: var(--dc-mint);
+  border-color: var(--dc-sage-light);
+}
+
+.fam-icon-btn.danger {
+  color: var(--dc-coral);
+}
+
+.fam-icon-btn.danger:hover {
+  background: var(--dc-coral-bg);
+  border-color: var(--dc-coral-border);
+}
+
+.fam-modal {
+  width: 100%;
+  max-width: 540px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--dc-white);
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  padding: 26px;
+}
+
+.fam-modal-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--dc-border);
+}
+
+.fam-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.fam-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.fam-field label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--dc-forest);
+}
+
+.fam-field input,
+.fam-field select,
+.fam-field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-sm);
+  background: var(--dc-cream-elevated);
+  color: var(--dc-charcoal);
+  font-size: 0.86rem;
+}
+
+.fam-field input:focus,
+.fam-field select:focus,
+.fam-field textarea:focus {
+  outline: none;
+  background: var(--dc-white);
+  border-color: var(--dc-sage);
+  box-shadow: 0 0 0 3px rgba(111, 155, 130, 0.14);
+}
+
+.fam-photo-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.fam-alert {
+  padding: 10px 13px;
+  border-radius: var(--radius-xs);
+  font-size: 0.82rem;
+  margin-bottom: 14px;
+}
+
+.fam-alert.error {
+  background: var(--dc-coral-bg);
+  color: #A6443F;
+  border: 1px solid var(--dc-coral-border);
+}
+
+.fam-alert.success {
+  background: var(--dc-success-bg);
+  color: var(--dc-success-text);
+  border: 1px solid #BFE1CD;
+}
+
+.fam-alert.info {
+  background: var(--dc-mint-soft);
+  color: var(--dc-forest);
+  border: 1px solid #C7D2FE;
+}
+
+.fam-status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+@media (max-width: 600px) {
+  .fam-form-grid {
+    grid-template-columns: 1fr;
+  }
+  .fam-modal {
+    padding: 20px;
+  }
+}

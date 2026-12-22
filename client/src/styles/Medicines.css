@@ -1,0 +1,277 @@
+/* =========================================
+   DOSECARE - MY MEDICINES COLLECTION
+   ========================================= */
+
+.med-hero {
+  background: linear-gradient(125deg, #1E1B4B 0%, #4F46E5 65%, #7C3AED 100%);
+  border-radius: var(--radius-xl);
+  padding: 24px 28px;
+  color: var(--dc-white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow-md);
+}
+
+.med-hero-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #DDEFE5;
+  margin-bottom: 8px;
+}
+
+.med-hero h2 {
+  color: var(--dc-white);
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+
+.med-hero p {
+  color: #E3F1E9;
+  font-size: 0.88rem;
+  max-width: 520px;
+}
+
+.med-hero-stats {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.med-hero-pill-stat {
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(221, 239, 229, 0.25);
+  border-radius: var(--radius-md);
+  padding: 12px 18px;
+  text-align: center;
+  min-width: 92px;
+}
+
+.med-hero-pill-stat strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  color: var(--dc-white);
+}
+
+.med-hero-pill-stat span {
+  font-size: 0.72rem;
+  color: #DDEFE5;
+}
+
+.med-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.med-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.med-search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.med-search-box svg {
+  position: absolute;
+  left: 12px;
+  color: var(--dc-muted-light);
+  pointer-events: none;
+}
+
+.med-controls input,
+.med-controls select {
+  height: 42px;
+  border: 1px solid var(--dc-border);
+  background: var(--dc-white);
+  border-radius: var(--radius-sm);
+  font-size: 0.84rem;
+  color: var(--dc-charcoal);
+  padding: 0 13px;
+}
+
+.med-controls input {
+  padding-left: 36px;
+  width: 230px;
+}
+
+.med-controls input:focus,
+.med-controls select:focus {
+  outline: none;
+  border-color: var(--dc-sage);
+  box-shadow: 0 0 0 3px rgba(111, 155, 130, 0.14);
+}
+
+.med-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.med-card {
+  background: var(--dc-white);
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: transform 0.22s var(--ease-smooth), box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.med-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: #C7DFD0;
+}
+
+.med-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.med-card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  background: var(--dc-mint);
+  color: var(--dc-forest);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.med-card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.med-card h3 {
+  font-size: 1.06rem;
+  color: var(--dc-forest);
+  margin: 0;
+}
+
+.med-dosage {
+  font-size: 0.82rem;
+  color: var(--dc-muted);
+  margin-top: 2px;
+}
+
+.med-details {
+  border-top: 1px solid #EFF1EA;
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.med-detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+}
+
+.med-detail-row span {
+  color: var(--dc-muted);
+}
+
+.med-detail-row strong {
+  color: var(--dc-forest);
+  font-weight: 600;
+}
+
+.med-stock-block {
+  background: var(--dc-cream-elevated);
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+}
+
+.med-stock-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.76rem;
+  margin-bottom: 6px;
+  color: var(--dc-muted);
+}
+
+.med-stock-head strong {
+  color: var(--dc-forest);
+}
+
+.med-safety-tip {
+  font-size: 0.77rem;
+  color: var(--dc-muted);
+  background: var(--dc-mint-soft);
+  border-radius: var(--radius-xs);
+  padding: 8px 10px;
+  line-height: 1.45;
+}
+
+.med-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.med-card-actions .dc-btn {
+  flex: 1;
+}
+
+.med-empty {
+  background: var(--dc-white);
+  border: 1px solid var(--dc-border);
+  border-radius: var(--radius-lg);
+  padding: 46px 20px;
+  text-align: center;
+}
+
+@media (max-width: 1120px) {
+  .med-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .med-hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .med-hero-stats {
+    width: 100%;
+  }
+  .med-hero-pill-stat {
+    flex: 1;
+  }
+  .med-grid {
+    grid-template-columns: 1fr;
+  }
+  .med-controls,
+  .med-search-box,
+  .med-controls input,
+  .med-controls select {
+    width: 100%;
+  }
+}

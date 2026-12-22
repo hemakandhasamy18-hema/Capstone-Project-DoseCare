@@ -1,0 +1,21 @@
+.edit-medicine-wrap {
+  max-width: 780px;
+}
+
+.edit-empty-state {
+  padding: 44px 24px;
+  background: var(--dc-mint-soft);
+  border: 1px solid #C7D2FE;
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.edit-empty-state h3 {
+  margin-bottom: 8px;
+}
+
+.edit-empty-state p {
+  color: var(--dc-muted);
+  font-size: 0.88rem;
+  margin-bottom: 20px;
+}
