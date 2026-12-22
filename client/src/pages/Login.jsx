@@ -7,7 +7,7 @@ import {
 import { useDoseCare } from "../context/DoseCareContext";
 import "../styles/auth.css";
 
-const API_URL = "http://localhost:5000/api/auth/login";
+const API_URL = "https://capstone-project-dosecare-1.onrender.com/api/auth/login";
 
 function Login() {
   const navigate = useNavigate();

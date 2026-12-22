@@ -5,7 +5,7 @@ import {
 } from "../components/Icons";
 import "../styles/auth.css";
 
-const API_URL = "http://localhost:5000/api/auth/register";
+const API_URL = "https://capstone-project-dosecare-1.onrender.com/api/auth/register";
 
 function Register() {
   const navigate = useNavigate();

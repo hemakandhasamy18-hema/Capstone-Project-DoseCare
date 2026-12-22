@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/family";
+const API_URL = "https://capstone-project-dosecare-1.onrender.com/api/family";
 
 export const getAuthToken = () => {
   return localStorage.getItem("token") || sessionStorage.getItem("token") || "";

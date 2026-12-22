@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api/medicines";
+const API_URL = "https://capstone-project-dosecare-1.onrender.com/api/medicines";
 
 export const addMedicine = async(medicineData) => {
     const token = localStorage.getItem("token");

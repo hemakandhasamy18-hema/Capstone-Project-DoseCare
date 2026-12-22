@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 
 const STORAGE_KEY = "dosecare_app_state_v2";
-const API_MEDICINES_URL = "http://localhost:5000/api/medicines";
+const API_MEDICINES_URL = "https://capstone-project-dosecare-1.onrender.com/api/medicines";
 
 const SAMPLE_MEDICINE_IDS = new Set([
   "med-1",
