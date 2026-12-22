@@ -1,4 +1,4 @@
-const Medicine = require("../models/Medicine");
+const Medicine = require("../models/medicine");
 
 // GET ALL MEDICINES
 const getMedicines = async(req, res) => {
